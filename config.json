@@ -1,2 +1,7 @@
 {version: 1}
+<<<<<<< HEAD
 {version: 1, func_calculator: [add]}
+=======
+{version: 1, func_calculator: [subtract]}
+>>>>>>> feature/subtract-calc
+{version: 1, func_calculator: [add, subtract]}
